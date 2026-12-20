@@ -34,7 +34,7 @@
 
 #### ⭐ Recent Stars
 
-- [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote) - KuKu Remote — Open code. Your nodes. Smooth control. (2 days ago)
+- [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote) - KuKu Remote — Open code. Your nodes. Smooth control. (3 days ago)
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 &#43; Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170&#43; 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 (2 weeks ago)
 - [t8y2/motty](https://github.com/t8y2/motty) - SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview. (2 weeks ago)
 - [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) - A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 (3 weeks ago)
