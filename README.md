@@ -50,10 +50,10 @@
 
 #### 👯 Check out some of my recent followers
 
+- [honeydatax](https://github.com/honeydatax)
 - [splincode](https://github.com/splincode)
 - [vibecodinguy](https://github.com/vibecodinguy)
 - [standardgalactic](https://github.com/standardgalactic)
 - [idimetrix](https://github.com/idimetrix)
-- [Connor9994](https://github.com/Connor9994)
 
 Want your own self-generating profile page? Check out [readme-scribe](https://github.com/muesli/readme-scribe)!
